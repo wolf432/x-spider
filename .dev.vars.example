@@ -1,0 +1,6 @@
+# X 网页客户端 Bearer（Worker 内部使用，不传给调用者）
+X_WEB_BEARER_TOKEN=
+# 可选：已有的授权游客会话，留空由 Worker 初始化
+X_GUEST_TOKEN=
+# 可选：单推文 GraphQL 操作 ID
+X_QUERY_ID=
